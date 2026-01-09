@@ -1,0 +1,16 @@
+{
+  "name": "n8n-monteblack",
+  "version": "1.0.0",
+  "description": "Automatización n8n",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "n8n": "latest"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
